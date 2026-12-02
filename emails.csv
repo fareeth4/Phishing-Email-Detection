@@ -1,0 +1,22 @@
+
+email,label
+"Congratulations! You won a free prize. Claim your reward now.",Phishing
+"Your bank account needs verification. Click this link immediately.",Phishing
+"Your password will expire. Verify your account now.",Phishing
+"Urgent! You have received a gift card. Claim it today.",Phishing
+"Your account has been suspended. Confirm your details.",Phishing
+"Click here to receive your cash reward.",Phishing
+"Your package delivery failed. Update your payment details.",Phishing
+"Congratulations! You are selected for a free lottery prize.",Phishing
+"Please verify your login details to avoid account closure.",Phishing
+"Your subscription has expired. Renew it using this link.",Phishing
+"Hello, please find the meeting agenda attached.",Safe
+"Your appointment is confirmed for tomorrow at 10 AM.",Safe
+"Thank you for attending our team meeting.",Safe
+"Your monthly bank statement is now available.",Safe
+"Please review the project report before Friday.",Safe
+"Your order has been shipped and is on its way.",Safe
+"The class schedule has been updated for next week.",Safe
+"Your payment was successfully received. Thank you.",Safe
+"Please find the assignment instructions attached.",Safe
+"Your interview is scheduled for Monday morning.",Safe
